@@ -72,7 +72,7 @@ echo "Log -> $LOG_FILE"
 echo "Output predictors -> $PREDICTORS_OUT"
 ```
 
-If predictors are used for LongBench, extract another WBT file for the instruct model by changing:
+If predictors are used for LongBench, enter `longbench` and extract another WBT file for the instruct model by changing:
 
 ```bash
 MODEL_ID="meta-llama/Meta-Llama-3.1-8B-Instruct"
